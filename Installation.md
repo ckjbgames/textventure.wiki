@@ -1,6 +1,6 @@
 This page will show you how to properly install Textventure on your machine.  
 Before you install Textventure on your system, make sure you have the following:
- * Python 2.7 (C implementation, available on the official Python website [here](https://www.python.org/downloads/)).
+ * Python 2.7 (tested with C implementation, available on the official Python website [here](https://www.python.org/downloads/)).
  * MySQL (any edition will do, as long as you are up to date)
  * MySQLdb library for Python (available [here](https://sourceforge.net/projects/mysql-python), also requires _mysql library)
 
