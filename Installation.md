@@ -14,17 +14,12 @@ Before you install Textventure on your system, make sure you have the following:
  1. Download the tarball for the latest version of Textventure. Extract the archive into a directory named `textventure` in `/usr/games` (create this directory if it does not exist).
  2. Modify the file permissions on Textventure itself and the launcher so that all users can execute them, and change the permissions on the help files so that all users have read access on them.
  3. Set up your MySQL database as necessary, and modify launcher.sh to comply with your setup.
- 4. In `/var/games` (once again, create it if it does not exist), create a directory named `textventure`, and, in this directory, create another named `saves`. Make sure you change the permissions so that anyone can read and write to files in `/var/games/textventure/saves`.
- 5. If you didn't care to read those instructions and do it yourself, execute the following bash script as root:
+ 4. In `/var/games` (once again, create this directory if it doesn't exist), create a directory named `textventure` and, within this directory, create another named `saves.` If you do a `tree` on `/var/games` if nothing else is in it, it should look like this:
 ```
-if [ -d /usr/games ]; then
-    cd /usr/games
-    wget 'https://github.com/ckjbgames/textventure/archive/(current version).tar.gz'
-    tar -xvzf (current_version).tar.gz
-    cd textventure
-    for x in ('bin/textventure' 'launcher/launcher.sh');do
-        chmod 754 $x 
-    done
-fi
-#WORK IN PROGRESS
+.
+└── textventure
+    └── saves
+```
+ 5. Change the permissions on this directory so that anyone can read files within it.
+ 6. If you didn't want to do all that, here's a script to do it for you:
 ```
