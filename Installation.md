@@ -22,4 +22,13 @@ Before you install Textventure on your system, make sure you have the following:
 ```
  5. Change the permissions on this directory so that anyone can read files within it.
  6. If you didn't want to do all that, here's a script to do it for you:
+```Shell
+if [ -d /usr/games ]; then
+    cd /usr/games
+    wget 'http://github.com/ckjbgames/textventure/archive/*current version*.tar.gz'
+    tar -xvzf '*current version*.tar.gz'
+    mv '*current version*' textventure
+    cd textventure
+    chmod 751 bin/textventure.py
+    chmod 751 launcher/launcher.sh
 ```
