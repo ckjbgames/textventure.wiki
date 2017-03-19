@@ -21,7 +21,11 @@ Before you install Textventure on your system, make sure you have the following:
     └── saves
 ```
  5. Change the permissions on this directory so that anyone can read files within it.
- 6. If you didn't want to do all that, here's a script to do it for you:
+ 6. Run this sed script on all the files to convert the DOS newlines to *Nix format:
+```sed
+s/.$//
+```
+ 7. If you didn't want to do all that, here's a script to do it for you:
 ```Shell
 if [ -d /usr/games ]; then
     cd /usr/games
